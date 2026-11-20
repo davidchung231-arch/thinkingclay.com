@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{- partial "head.html" . -}}
+  <link rel="preload" as="image" href="/images/hero/mountains.webp" type="image/webp">
+</head>
+<body class="tc-site tc-home">
+  {{- partial "header.html" . -}}
+  <main id="main-content">
+    {{ partial "tc-slideshow.html" . }}
+    <section class="tc-section tc-intro-section" aria-labelledby="intro-heading">
+      <div class="tc-section-heading"><p class="tc-eyebrow">A practical partner</p><h2 id="intro-heading">Finding a way through complexity.</h2></div>
+      <div class="tc-section-copy"><p>We help businesses prepare for meetings, communicate with U.S. professionals, coordinate follow-up, and improve everyday workflows.</p><a class="tc-text-link" href="/about/">Meet Thinking Clay <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="tc-section tc-services-section" aria-labelledby="services-heading">
+      <div class="tc-section-heading"><p class="tc-eyebrow">What we do</p><h2 id="services-heading">Practical support for the work ahead.</h2></div>
+      <div class="tc-service-grid">
+        <article class="tc-service-card"><span class="tc-card-number">01</span><h3>U.S. &amp; Korea Market Entry &amp; Business Support</h3><p>Practical business coordination and operational support for companies entering or operating in the U.S. or Korean markets.</p></article>
+        <article class="tc-service-card"><span class="tc-card-number">02</span><h3>Business Communication &amp; Coordination</h3><p>Helping Korean-speaking clients communicate effectively with U.S. professionals, organize information, prepare for meetings, and coordinate business-related matters.</p></article>
+        <article class="tc-service-card"><span class="tc-card-number">03</span><h3>AI &amp; Business Process Improvement</h3><p>Helping businesses improve workflows, reduce repetitive tasks, and use practical AI tools.</p></article>
+      </div>
+    </section>
+    <section class="tc-section tc-cta-section" aria-labelledby="cta-heading"><p class="tc-eyebrow">Start with a conversation</p><h2 id="cta-heading">Clearer next steps begin with a good question.</h2><a class="tc-button tc-button-dark" href="/contact/">Tell us what you are working on <span aria-hidden="true">↗</span></a></section>
+  </main>
+
+{{- partial "footer.html" . -}}
+
+{{ if .Params.redirect }}
+<meta http-equiv="refresh" content="{{ .Params.redirectDelay | default 3 }};url={{ .Params.redirect }}">
+<script>setTimeout(()=>location.href="{{ .Params.redirect }}",{{ .Params.redirectDelay | default 3000 }});</script>
+{{ end }}
+
+</body>
+</html>

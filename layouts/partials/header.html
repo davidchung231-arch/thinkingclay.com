@@ -29,7 +29,7 @@
     {{ $koPath := "/ko/" }}
     {{ if $isKo }}
       {{ $enPath = replaceRE "^/ko" "" .RelPermalink }}
-      {{ if eq $enPath "" }}{{ $enPath = "/" }}{{ end }}
+      {{ if or (eq $enPath "") (eq $enPath "/") }}{{ $enPath = "/consulting/" }}{{ end }}
       {{ $koPath = .RelPermalink }}
     {{ else if hasPrefix .RelPermalink "/about" }}{{ $koPath = "/ko/about/" }}
     {{ else if hasPrefix .RelPermalink "/services" }}{{ $koPath = "/ko/services/" }}

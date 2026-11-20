@@ -6,7 +6,9 @@ draft: false
 
 ## Privacy Policy
 
-**Last updated: January 1, 2026**
+**Last updated: November 19, 2026**
+
+This policy applies to the informational website at **thinkingclay.com**, including its business inquiry forms. It does not govern accounts, user content, or payments on linked apps. KefiVerse is a separate service provided by Thinking Clay LLC; see its [Privacy Policy, including its Notice at Collection](https://kefiverse.app/privacy).
 
 ### 1. Information We Collect
 
@@ -16,7 +18,7 @@ When you contact us through our website, we collect the following personal infor
 - **Email address** — to respond to your inquiry
 - **Message content** — to understand your needs and provide appropriate assistance
 
-This information is collected only when voluntarily submitted through our contact form.
+You provide this information when you submit the form. Our hosting provider, GitHub Pages, logs visitors’ IP addresses for security. For details, see [GitHub’s hosting data collection notice](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
 ### 2. How We Use Your Information
 
@@ -32,7 +34,7 @@ We do not use your information for marketing, advertising, or any purpose unrela
 
 We use **Formspree** (formspree.io) as a third-party service to process contact form submissions. Formspree acts as a data processor on our behalf and receives your name, email address, and message for the sole purpose of delivering it to our inbox. Formspree's privacy practices are governed by their own privacy policy available at [formspree.io/privacy-policy](https://formspree.io/privacy-policy).
 
-We do not share your personal information with any other third parties, except as required by law or applicable regulations.
+GitHub provides website hosting and processes IP addresses for security as noted above. We may disclose information when required by law. We do not sell personal information or share it for cross-context behavioral advertising.
 
 ### 4. Data Retention
 
@@ -40,7 +42,7 @@ We retain your personal information for a period of **three (3) years** followin
 
 ### 5. Your Rights
 
-Under applicable law, including the California Consumer Privacy Act (CCPA), you have the right to:
+Under applicable law, you may have the right to:
 
 - **Right to Know** — request disclosure of the personal information we collect, use, and share
 - **Right to Delete** — request deletion of your personal information (subject to legal or professional retention requirements)
@@ -54,7 +56,7 @@ We implement reasonable administrative, technical, and physical safeguards desig
 
 ### 7. Cookies and Tracking
 
-This website does **not** use cookies, tracking pixels, analytics tools, or advertising identifiers. We do not track your browsing behavior across websites.
+Thinking Clay does not use this website for cross-site advertising or audience analytics. Accessibility preferences, such as text size and contrast, can be saved locally in your browser. Linked apps and service providers have separate practices described in their own policies.
 
 ### 8. Children's Privacy
 
@@ -66,7 +68,7 @@ This website is operated from the United States. If you are accessing this websi
 
 ### 10. Changes to This Policy
 
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. Your continued use of the website following any changes constitutes acceptance of the revised policy.
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. We will provide any additional notice required by applicable law.
 
 ### 11. Contact Us
 

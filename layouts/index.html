@@ -1,34 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  {{- partial "head.html" . -}}
-  <link rel="preload" as="image" href="/images/hero/mountains.webp" type="image/webp">
-</head>
-<body class="tc-site tc-home">
-  {{- partial "header.html" . -}}
-  <main id="main-content">
-    {{ partial "tc-slideshow.html" . }}
-    <section class="tc-section tc-intro-section" aria-labelledby="intro-heading">
-      <div class="tc-section-heading"><p class="tc-eyebrow">A practical partner</p><h2 id="intro-heading">Finding a way through complexity.</h2></div>
-      <div class="tc-section-copy"><p>We help businesses prepare for meetings, communicate with U.S. professionals, coordinate follow-up, and improve everyday workflows.</p><a class="tc-text-link" href="/about/">Meet Thinking Clay <span aria-hidden="true">↗</span></a></div>
-    </section>
-    <section class="tc-section tc-services-section" aria-labelledby="services-heading">
-      <div class="tc-section-heading"><p class="tc-eyebrow">What we do</p><h2 id="services-heading">Practical support for the work ahead.</h2></div>
-      <div class="tc-service-grid">
-        <article class="tc-service-card"><span class="tc-card-number">01</span><h3>U.S. &amp; Korea Market Entry &amp; Business Support</h3><p>Practical business coordination and operational support for companies entering or operating in the U.S. or Korean markets.</p></article>
-        <article class="tc-service-card"><span class="tc-card-number">02</span><h3>Business Communication &amp; Coordination</h3><p>Helping Korean-speaking clients communicate effectively with U.S. professionals, organize information, prepare for meetings, and coordinate business-related matters.</p></article>
-        <article class="tc-service-card"><span class="tc-card-number">03</span><h3>AI &amp; Business Process Improvement</h3><p>Helping businesses improve workflows, reduce repetitive tasks, and use practical AI tools.</p></article>
-      </div>
-    </section>
-    <section class="tc-section tc-cta-section" aria-labelledby="cta-heading"><p class="tc-eyebrow">Start with a conversation</p><h2 id="cta-heading">Clearer next steps begin with a good question.</h2><a class="tc-button tc-button-dark" href="/contact/">Tell us what you are working on <span aria-hidden="true">↗</span></a></section>
-  </main>
-
-{{- partial "footer.html" . -}}
-
-{{ if .Params.redirect }}
-<meta http-equiv="refresh" content="{{ .Params.redirectDelay | default 3 }};url={{ .Params.redirect }}">
-<script>setTimeout(()=>location.href="{{ .Params.redirect }}",{{ .Params.redirectDelay | default 3000 }});</script>
-{{ end }}
-
-</body>
-</html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ .Params.seoTitle }}</title><meta name="description" content="{{ .Description }}"><link rel="canonical" href="{{ .Permalink }}">{{ $css := resources.Get "css/thinking-clay-hub.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header class="top"><a class="wordmark" href="/" aria-current="page">Thinking Clay<span></span></a><a lang="ko" href="/ko/">한국어</a></header>
+<main id="main" tabindex="-1">
+<section class="hero">
+<h1>Thinking Clay</h1>
+<p>Consulting and tools for work, learning, and everyday life.</p>
+</section>
+<nav class="choices" aria-label="Explore Thinking Clay">
+<a class="card consulting" href="/consulting/" aria-labelledby="consulting-action" aria-describedby="consulting-desc">
+<span class="medallion"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none"><path d="M10 36h28M13.5 32h21M16 32V19m8 13V19m8 13V19M12 15.5 24 8l12 7.5H12Z"/></svg></span>
+<h2>Consulting</h2><p id="consulting-desc">Explore our advisory services.</p><span class="card-action" id="consulting-action">Explore Consulting</span>
+</a>
+<a class="card apps" href="/apps/" aria-labelledby="apps-action" aria-describedby="apps-desc">
+<span class="medallion"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none"><rect x="10" y="10" width="12" height="12" rx="3"/><rect x="26" y="10" width="12" height="12" rx="3"/><rect x="10" y="26" width="12" height="12" rx="3"/><path d="M32 26v12m-6-6h12"/></svg></span>
+<h2>Apps</h2><p id="apps-desc">Discover Kefiverse and Vocabrave.</p><span class="card-action" id="apps-action">Explore Apps</span>
+</a>
+</nav>
+</main>
+<footer class="foot"><span>Thinking Clay LLC</span><nav class="hub-foot-links" aria-label="Footer"><a href="/terms/">Terms of Use</a><a href="/privacy/">Privacy Policy</a><a href="/notice-at-collection/">Notice at Collection</a></nav></footer>
+</div></body></html>

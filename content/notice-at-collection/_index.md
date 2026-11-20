@@ -6,19 +6,19 @@ draft: false
 
 ## Notice at Collection
 
-**Last updated: January 1, 2026**
+**Last updated: November 19, 2026**
 
-This notice applies to California residents and complies with the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA).
+This notice describes information collected in connection with the informational website at **thinkingclay.com**, including what happens when you submit a business inquiry. Privacy rights apply as provided by applicable law. For KefiVerse accounts, content, or billing, see the separate [KefiVerse Privacy Policy and Notice at Collection](https://kefiverse.app/privacy).
 
 ### Categories of Personal Information Collected
 
-When you submit our contact form, we collect the following categories of personal information:
+The following categories are involved when you visit this site or submit a business inquiry:
 
 | Category | Examples Collected | Purpose |
 |---|---|---|
 | **Identifiers** | Name, email address | To identify you and respond to your inquiry |
 | **Customer Records** | Message content | To understand your needs and provide appropriate assistance |
-| **Internet Activity** | None | This website does not collect IP addresses or browsing data |
+| **Technical information** | IP address logged by GitHub Pages when you visit | Website security; see [GitHub’s hosting data collection notice](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) |
 
 ### How We Use Your Information
 
@@ -34,14 +34,18 @@ We do not use your personal information for automated decision-making or profili
 
 We share your personal information only with the following categories of third parties:
 
-- **Service Providers:** Formspree (formspree.io) — contact form submission processor
+- **Service Providers:** Formspree (formspree.io) processes contact submissions. GitHub Pages hosts the site and logs IP addresses for security.
 - **Legal Authorities:** When required by law, subpoena, or other legal process
 
 We do **not** sell your personal information. We do **not** share your personal information for cross-context behavioral advertising.
 
+### Retention
+
+We retain business inquiry information for three years following our last communication, or longer if required by applicable obligations. GitHub handles website security logs under its own privacy practices.
+
 ### Your California Privacy Rights
 
-Under the CCPA and CPRA, you have the following rights:
+Where the CCPA and CPRA apply, these rights include:
 
 #### Right to Know
 You have the right to request disclosure of the personal information we collect, use, and share about you.
@@ -53,7 +57,7 @@ You have the right to request deletion of your personal information, subject to 
 You have the right to request correction of inaccurate personal information we maintain about you.
 
 #### Right to Limit Use of Sensitive Personal Information
-This website does not collect "sensitive personal information" as defined under CPRA.
+The business inquiry form does not request sensitive personal information. Please do not include sensitive or confidential information in a message.
 
 #### Right to Non-Discrimination
 We will not discriminate against you for exercising any of your privacy rights. This means we will not:

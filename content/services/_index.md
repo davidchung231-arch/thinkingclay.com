@@ -6,6 +6,10 @@ layout: services
 description: "Business support, communication, coordination, and practical AI process improvement from Thinking Clay LLC."
 ---
 
+## U.S. Buyer Outreach Writing — $49 pilot
+
+English product introduction, first-contact email and follow-up email for one product. AI-assisted and human-reviewed. [Explore the pilot package](/services/business-writing/).
+
 ## U.S. & Korea Market Entry & Business Support
 
 For businesses entering or operating in the U.S. or Korean markets, we help identify operational tasks, organize information, and coordinate with local professionals and service providers. Depending on the agreed scope, deliverables may include a task list, organized materials, and follow-up coordination. [Tell us about your needs](/contact/).

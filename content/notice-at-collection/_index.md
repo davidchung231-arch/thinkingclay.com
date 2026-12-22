@@ -6,9 +6,9 @@ draft: false
 
 ## Notice at Collection
 
-**Last updated: November 19, 2026**
+**Last updated: December 22, 2026**
 
-This notice describes information collected in connection with the informational website at **thinkingclay.com**, including what happens when you submit a business inquiry. Privacy rights apply as provided by applicable law. For KefiVerse accounts, content, or billing, see the separate [KefiVerse Privacy Policy and Notice at Collection](https://kefiverse.app/privacy).
+This notice describes information collected in connection with the informational website at **thinkingclay.com**, including what happens when you submit a business inquiry or purchase the Buyer Outreach Writing pilot through Stripe-hosted checkout. Privacy rights apply as provided by applicable law. For KefiVerse accounts, content, or billing, see the separate [KefiVerse Privacy Policy and Notice at Collection](https://kefiverse.app/privacy).
 
 ### Categories of Personal Information Collected
 
@@ -19,6 +19,7 @@ The following categories are involved when you visit this site or submit a busin
 | **Identifiers** | Name, email address | To identify you and respond to your inquiry |
 | **Customer Records** | Message content | To understand your needs and provide appropriate assistance |
 | **Technical information** | IP address logged by GitHub Pages when you visit | Website security; see [GitHub’s hosting data collection notice](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) |
+| **Commercial and order information** | Checkout email, transaction details and submitted non-confidential product information; billing information processed by Stripe | Payment, tax calculation, delivery, customer support, refunds and transaction records |
 
 ### How We Use Your Information
 
@@ -27,6 +28,7 @@ Your personal information is used for the following business purposes:
 - To respond to your inquiry or message
 - To provide the services or information you requested
 - To follow up on our communication
+- To fulfill writing-service orders, handle payment and refunds, maintain transaction records, and prevent fraud
 
 We do not use your personal information for automated decision-making or profiling.
 
@@ -34,7 +36,7 @@ We do not use your personal information for automated decision-making or profili
 
 We share your personal information only with the following categories of third parties:
 
-- **Service Providers:** Formspree (formspree.io) processes contact submissions. GitHub Pages hosts the site and logs IP addresses for security.
+- **Service Providers:** Formspree (formspree.io) processes contact submissions. GitHub Pages hosts the site and logs IP addresses for security. Stripe processes payment and checkout data. AI drafting tools, including OpenAI services, assist with drafting from non-confidential product facts and business context; human review is performed before delivery. Please do not submit confidential or sensitive data.
 - **Legal Authorities:** When required by law, subpoena, or other legal process
 
 We do **not** sell your personal information. We do **not** share your personal information for cross-context behavioral advertising.

@@ -18,6 +18,8 @@
     {{ if or (eq $enPath "") (eq $enPath "/") }}{{ $enPath = "/consulting/" }}{{ end }}
     {{ $koPath = .RelPermalink }}
   {{ else if hasPrefix .RelPermalink "/about" }}{{ $koPath = "/ko/about/" }}
+  {{ else if eq .RelPermalink "/services/business-writing/" }}{{ $koPath = "/ko/services/business-writing/" }}
+    {{ else if eq .RelPermalink "/services/business-writing-terms/" }}{{ $koPath = "/ko/services/business-writing-terms/" }}
   {{ else if hasPrefix .RelPermalink "/services" }}{{ $koPath = "/ko/services/" }}
   {{ else if hasPrefix .RelPermalink "/resources/" }}{{ if .IsPage }}{{ $koPath = printf "/ko%s" .RelPermalink }}{{ else }}{{ $koPath = "/ko/resources/" }}{{ end }}
   {{ else if hasPrefix .RelPermalink "/contact" }}{{ $koPath = "/ko/contact/" }}{{ end }}

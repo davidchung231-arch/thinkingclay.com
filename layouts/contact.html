@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
   {{- partial "head.html" . -}}
 </head>
 <body class="tc-site tc-contact-page">
@@ -45,6 +46,10 @@
     'use strict';
     var form = document.getElementById('contact-form');
     if (!form) return;
+    var message = document.getElementById('contact-message');
+    if (message && !message.value && new URLSearchParams(window.location.search).get('service') === 'business-writing') {
+      message.value = "$49 Business writing pilot request\n\nPublic product link or non-confidential product details:\n\nTarget buyer type:\n\nWhat you want to communicate:\n";
+    }
     var successEl = document.getElementById('contact-success');
     var errorEl = document.getElementById('contact-error');
     var endpoint = 'https://formspree.io/f/mkodwylo';

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="{{ .Params.pageLanguage | default "en" }}">
+<head>
+  <meta charset="utf-8">
+  {{- partial "head.html" . -}}
+</head>
+<body class="tc-site tc-interior{{ if eq .Params.pageLanguage "ko" }} tc-korean-page{{ end }}">
+  {{- partial "header.html" . -}}
+  <main id="main-content">
+    <section class="tc-page-hero" aria-labelledby="page-title"><p class="tc-eyebrow">Thinking Clay LLC</p><h1 id="page-title" style="word-break:keep-all;font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.15">{{ .Title }}</h1></section>
+    <section class="tc-reading-section">{{ .Content }}<p><a href="{{ if eq .Params.pageLanguage "ko" }}/ko/services/business-writing/{{ else }}/services/business-writing/{{ end }}">{{ if eq .Params.pageLanguage "ko" }}상품 안내로 돌아가기{{ else }}Return to the package{{ end }}</a></p></section>
+  </main>
+  {{- partial "footer.html" . -}}
+</body>
+</html>

@@ -6,9 +6,9 @@ draft: false
 
 ## Terms of Use
 
-**Last updated: November 19, 2026**
+**Last updated: December 22, 2026**
 
-These terms apply to the informational website at **thinkingclay.com**. This website does not process app purchases, subscriptions, or cancellations. KefiVerse is a separate service provided by Thinking Clay LLC. Its [Terms of Use](https://kefiverse.app/terms) govern KefiVerse accounts, prices, billing and renewal, plan changes, cancellation, and refunds. See its [Privacy Policy](https://kefiverse.app/privacy) for its data and payment processing practices. A product listed as forthcoming is not offered for purchase on this site.
+These terms apply to the informational website at **thinkingclay.com**. This website does not process app purchases, subscriptions, or cancellations. KefiVerse is a separate service provided by Thinking Clay LLC. Its [Terms of Use](https://kefiverse.app/terms) govern KefiVerse accounts, prices, billing and renewal, plan changes, cancellation, and refunds. See its [Privacy Policy](https://kefiverse.app/privacy) for its data and payment processing practices. A product listed as forthcoming is not offered for purchase on this site. The separate Buyer Outreach Writing pilot is a one-time business-writing service; its [service terms](/services/business-writing-terms/) govern that purchase through Stripe-hosted checkout.
 
 ### 1. Acceptance of Terms
 

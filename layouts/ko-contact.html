@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+  <meta charset="utf-8">
   {{- partial "head.html" . -}}
 </head>
 <body class="tc-site tc-contact-page tc-korean-page">
@@ -28,6 +29,10 @@
     'use strict';
     var form = document.getElementById('contact-form');
     if (!form) return;
+    var message = document.getElementById('contact-message');
+    if (message && !message.value && new URLSearchParams(window.location.search).get('service') === 'business-writing') {
+      message.value = "$49 영문 비즈니스 문서 상품 문의\n\n공개 제품 링크 또는 비밀이 아닌 제품 정보:\n\n희망 바이어 유형:\n\n전달하고 싶은 내용:\n";
+    }
     var successEl = document.getElementById('contact-success');
     var errorEl = document.getElementById('contact-error');
     var endpoint = 'https://formspree.io/f/mkodwylo';

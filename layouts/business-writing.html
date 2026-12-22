@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="{{ .Params.pageLanguage | default "en" }}">
+<head>
+  <meta charset="utf-8">
+  {{- partial "head.html" . -}}
+  <style>
+    .bw-hero{max-width:1120px;margin:0 auto;padding:clamp(2.5rem,5vw,5rem) 2rem;display:grid;grid-template-columns:1.45fr 1fr;gap:2rem;align-items:center}
+    .bw-hero h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.12;margin:.6rem 0 1rem;word-break:keep-all;overflow-wrap:anywhere}
+    .bw-hero p{font-size:1.13rem;line-height:1.7;margin:.75rem 0;color:var(--tc-muted)}
+    .bw-card{background:#fff;border:1px solid var(--tc-line);padding:clamp(1.4rem,3vw,2.4rem);border-radius:2px}
+    .bw-price{display:block;font-family:Inter,Arial,sans-serif;font-size:3rem;font-weight:700;letter-spacing:-.06em;color:var(--tc-charcoal)}
+    .bw-card .tc-button{display:flex;margin:1.1rem 0 .7rem;text-transform:none;letter-spacing:0;font-size:1rem;text-align:center}
+    .bw-card .bw-note{font-size:.95rem;line-height:1.55}
+    .bw-checkout{margin:1.1rem 0}
+    .bw-checkout button{width:100%;cursor:pointer}
+    .bw-assent{display:flex;gap:.7rem;align-items:flex-start;color:var(--tc-charcoal);font-size:.95rem;line-height:1.55}
+    .bw-assent input{flex:0 0 auto;width:1.15rem;height:1.15rem;margin:.2rem 0;accent-color:var(--tc-charcoal)}
+    .bw-assent a{color:inherit;text-decoration:underline}
+    .bw-content{padding-top:1rem!important}
+    .bw-content h2:first-child{margin-top:1.5rem}
+    .bw-content h2{word-break:keep-all}
+    .bw-end{padding:1.5rem 0 0;border-top:1px solid var(--tc-line);margin-top:2.5rem}
+    @media(max-width:780px){.bw-hero{grid-template-columns:1fr;padding:2rem 1.1rem;gap:1rem}.bw-hero h1{font-size:2.35rem}}
+  </style>
+</head>
+<body class="tc-site tc-interior{{ if eq .Params.pageLanguage "ko" }} tc-korean-page{{ end }}">
+  {{- partial "header.html" . -}}
+  {{ $ko := eq .Params.pageLanguage "ko" }}
+  <main id="main-content">
+    <section class="bw-hero" aria-labelledby="page-title">
+      <div>
+        <p class="tc-eyebrow">{{ if $ko }}비즈니스 문서 작성 지원{{ else }}Business writing support{{ end }}</p>
+        <h1 id="page-title">{{ if $ko }}미국 바이어에게 보낼 영어, 준비해 드립니다.{{ else }}Introduce your product to U.S. buyers in clear English.{{ end }}</h1>
+        <p>{{ if $ko }}제품 소개문부터 첫 접촉과 후속 이메일까지. 한국과 미국의 업무 환경을 이해하는 Thinking Clay의 AI 보조·사람 검수 서비스입니다.{{ else }}A product introduction, first-contact email and follow-up email, drafted with AI and reviewed by a person who understands Korean and U.S. business communication.{{ end }}</p>
+      </div>
+      <aside class="bw-card" id="order" aria-label="{{ if $ko }}시험 상품 가격{{ else }}Pilot package price{{ end }}">
+        <p class="tc-eyebrow">{{ if $ko }}시험 판매 · 제품 1개{{ else }}Pilot · one product{{ end }}</p>
+        <span class="bw-price">$49 <span style="font-size:1rem;letter-spacing:0">USD</span></span>
+        <p>{{ if $ko }}영문 문서 3개 · 1회성 상품{{ else }}Three English deliverables · one-time package{{ end }}</p>
+        <p class="bw-note">{{ if $ko }}최초 3건 한정 · 충분한 자료 접수 후 미국 영업일 3일 이내 · 수정 1회 · 적용 세금 별도{{ else }}First 3 orders · 3 U.S. business days after sufficient materials · one revision · applicable taxes additional{{ end }}</p>
+        <form class="bw-checkout" method="get" action="https://buy.stripe.com/eVqdR90wP4hKf93gCM4gg00">
+          <label class="bw-assent"><input type="checkbox" required aria-required="true"> <span>{{ if $ko }}<a href="/ko/services/business-writing-terms/">상품 이용 조건</a>을 읽고 동의합니다. <a href="/privacy/">개인정보처리방침(영문)</a>을 확인했습니다.{{ else }}I agree to the <a href="/services/business-writing-terms/">service terms</a> and have reviewed the <a href="/privacy/">privacy policy</a>.{{ end }}</span></label>
+          <button type="submit" class="tc-button tc-button-dark">{{ if $ko }}$49 결제하기{{ else }}Pay $49{{ end }}</button>
+        </form>
+        <p class="bw-note">{{ if $ko }}Stripe 보안 결제 · 구독 없음. 결제 전 <a href="{{ if $ko }}/ko/contact/{{ else }}/contact/{{ end }}?service=business-writing">무료 문의</a>도 가능합니다.{{ else }}Secure Stripe checkout · no subscription. <a href="/contact/?service=business-writing">Ask a question</a> before ordering.{{ end }}</p>
+      </aside>
+    </section>
+    <section class="tc-reading-section bw-content">{{ .Content }}
+      <div class="bw-end">
+        <a class="tc-button tc-button-dark" style="text-transform:none;letter-spacing:0;font-size:1rem" href="#order">{{ if $ko }}상품 주문하기{{ else }}Order the package{{ end }}</a>
+        <p>{{ if $ko }}Thinking Clay LLC는 비법률 비즈니스 지원을 제공하며 법률자문 또는 법률대리를 제공하지 않습니다.{{ else }}Thinking Clay LLC provides non-legal business support, not legal advice or representation.{{ end }}</p>
+      </div>
+    </section>
+  </main>
+  {{- partial "footer.html" . -}}
+</body>
+</html>

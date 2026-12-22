@@ -6,9 +6,9 @@ draft: false
 
 ## Privacy Policy
 
-**Last updated: November 19, 2026**
+**Last updated: December 22, 2026**
 
-This policy applies to the informational website at **thinkingclay.com**, including its business inquiry forms. It does not govern accounts, user content, or payments on linked apps. KefiVerse is a separate service provided by Thinking Clay LLC; see its [Privacy Policy, including its Notice at Collection](https://kefiverse.app/privacy).
+This policy applies to the informational website at **thinkingclay.com**, including its business inquiry forms. It also describes our processing for the Buyer Outreach Writing pilot. It does not govern accounts, user content, or payments on linked apps. KefiVerse is a separate service provided by Thinking Clay LLC; see its [Privacy Policy, including its Notice at Collection](https://kefiverse.app/privacy).
 
 ### 1. Information We Collect
 
@@ -18,7 +18,7 @@ When you contact us through our website, we collect the following personal infor
 - **Email address** — to respond to your inquiry
 - **Message content** — to understand your needs and provide appropriate assistance
 
-You provide this information when you submit the form. Our hosting provider, GitHub Pages, logs visitors’ IP addresses for security. For details, see [GitHub’s hosting data collection notice](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
+You provide this information when you submit the form. For purchases of the Buyer Outreach Writing service, Stripe collects the email address, billing information needed for payment and applicable tax, and order details (public product facts or link, buyer type and optional message). Thinking Clay receives order email, relevant transaction and order information for fulfillment, delivery and support. Card numbers are processed by Stripe and are not collected by this website. Our hosting provider, GitHub Pages, logs visitors’ IP addresses for security. For details, see [GitHub’s hosting data collection notice](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
 ### 2. How We Use Your Information
 
@@ -27,12 +27,15 @@ Your personal information is used solely for the following purposes:
 - To respond to your inquiry or message
 - To provide the services or information you requested
 - To follow up on our communication as needed
+- To process and fulfill writing-service orders, issue refunds, maintain transaction records, and prevent fraud
 
 We do not use your information for marketing, advertising, or any purpose unrelated to your specific inquiry.
 
 ### 3. Third-Party Data Processors
 
 We use **Formspree** (formspree.io) as a third-party service to process contact form submissions. Formspree acts as a data processor on our behalf and receives your name, email address, and message for the sole purpose of delivering it to our inbox. Formspree's privacy practices are governed by their own privacy policy available at [formspree.io/privacy-policy](https://formspree.io/privacy-policy).
+
+For the Buyer Outreach Writing service, [Stripe](https://stripe.com/privacy) processes checkout and payments and supplies order information to Thinking Clay. We use AI drafting tools (including OpenAI services) to prepare drafts from non-confidential product facts and requested business context, and a person reviews them prior to delivery. Please do not include confidential information or personal data other than necessary contact details. We avoid submitting customer billing or contact information in AI drafting prompts.
 
 GitHub provides website hosting and processes IP addresses for security as noted above. We may disclose information when required by law. We do not sell personal information or share it for cross-context behavioral advertising.
 
